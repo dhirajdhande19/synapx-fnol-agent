@@ -1,0 +1,23 @@
+{
+  "extractedFields": {
+    "policyNumber": null,
+    "insuredName": null,
+    "dateOfLoss": null,
+    "locationOfLoss": null,
+    "description": null,
+    "vehicleMake": null,
+    "vehicleModel": null,
+    "vin": null,
+    "estimateAmount": null
+  },
+  "missingFields": [
+    "policyNumber",
+    "insuredName",
+    "dateOfLoss",
+    "locationOfLoss",
+    "description",
+    "estimateAmount"
+  ],
+  "recommendedRoute": "Manual Review",
+  "reasoning": "Missing mandatory fields: policyNumber, insuredName, dateOfLoss, locationOfLoss, description, estimateAmount"
+}
